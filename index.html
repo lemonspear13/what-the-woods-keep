@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What the Woods Keep</title>
+    <link rel="icon" href="data:," />
+    <style>html,body{color:#efe9da;background:#05080b;height:100%;margin:0;font:600 19px/1.35 Segoe UI,system-ui,sans-serif;overflow:hidden}[hidden]{display:none!important}#view,#view canvas{width:100%;height:100%;display:block;position:fixed;inset:0}#hud{pointer-events:none;text-shadow:0 1px 3px #000,0 0 10px #000a;position:fixed;inset:0}#hud>*{position:absolute}#corner{top:3.5%;left:3%}#score{font-size:28px}.bar{background:#0009;border-radius:3px;width:170px;height:6px;margin:6px 0 10px;overflow:hidden}.bar>div{background:#efe9da;height:100%}#time.dusk{background:#ff9b52}#time.night{background:#7fa3dd}#battery.low{background:#ff6a4a}#goal{text-align:center;font-size:21px;top:3.5%;left:0;right:0}#room{font-size:20px;top:3.5%;right:3%}#meters{bottom:4%;left:3%}#home{color:#efe9dac9;justify-content:center;align-items:center;gap:9px;font-size:17px;display:flex;top:7.6%;left:0;right:0}#home-way{border:6px solid #0000;border-top:0;border-bottom:14px solid #ffd9a0;width:0;height:0}#hint{text-align:right;white-space:pre;color:#efe9dac9;max-width:40%;bottom:4%;right:3%}#dot{background:#efe9dacc;border-radius:50%;width:5px;height:5px;margin:-2.5px;top:50%;left:50%;box-shadow:0 0 3px #000}#prompt,#toast,#friend{text-align:center;font-size:21px;left:0;right:0}#prompt{top:60%}#toast{color:#ffd9a0;top:67%}#friend{color:#ff8a6a;font-size:24px;top:12%}#prompt.no,#toast.no{color:#ff9b84}#prompt{white-space:pre-line}#stuff>div{align-items:center;gap:8px;height:38px;transition:color .5s;display:flex}#stuff img{width:38px;height:38px}#stuff b{min-width:20px;font-size:22px}#stuff>.more{color:#ffd36e;transition:none}#stuff>.more img{transform:scale(1.25)}#build{text-align:center;bottom:2.5%;left:50%;transform:translate(-50%)}#slots{justify-content:center;gap:5px;display:flex}#slots>div{background:#0b1115d9;border:2px solid #fff2;border-radius:6px;width:82px;height:92px;font-size:14px;line-height:1.1;position:relative}#slots img,#slots em{width:60px;height:60px;margin:4px auto 1px;display:block}#slots em,#tools em{color:#efe9da55;text-align:center;font:700 40px/60px Georgia,serif}#slots i{color:#efe9dab0;font-size:16px;font-style:normal;position:absolute;top:3px;left:6px}#slots>.chosen{background:#3a2c1ee6;border-color:#ffd9a0}#slots>.poor img,#slots>.lost img{opacity:.4}#slots>.lost img{filter:grayscale()brightness(.5)}#slots u{gap:3px;text-decoration:none;display:flex;position:absolute;top:6px;right:5px}#slots s{background:#efe9da66;border-radius:50%;width:6px;height:6px}#slots s.on{background:#ffd9a0}#slots s.no{background:0 0;box-shadow:inset 0 0 0 1px #efe9da55}#kinds{white-space:nowrap;color:#efe9dab0;justify-content:center;gap:14px;margin:0 0 7px;font-size:16px;display:flex}#kinds .on{color:#ffd9a0}#kinds .no{color:#efe9da66}#kinds .key{color:#efe9da}#slots>.poor,#slots>.lost{color:#efe9da90}#about{background:#0b1115d9;border-radius:6px;align-items:center;gap:10px;margin:0 0 7px;padding:5px 14px;font-size:18px;display:inline-flex}#about b{color:#ffd9a0;font-size:20px}#how{margin-top:6px;font-size:17px}.cost{color:#b9e6a8;align-items:center;gap:3px;margin-right:10px;display:inline-flex}.cost.short{color:#ff9b84}.cost img{width:30px;height:30px}#craft{background:#0b1115ee;border:1px solid #ffffff26;border-radius:10px;width:min(620px,88vw);padding:18px 22px;top:50%;left:50%;transform:translate(-50%,-50%)}#craft h2{margin:0 0 10px;font:700 28px Georgia,serif}#craft>p{color:#efe9dac9;margin:12px 0 0;font-size:17px}#tools>div{border:2px solid #ffffff1c;border-radius:8px;align-items:center;gap:14px;margin-bottom:8px;padding:9px 12px;display:flex}#tools i{width:18px;font-size:24px;font-style:normal}#tools img,#tools em{flex:none;width:72px;height:72px}#tools em{line-height:72px}#tools p{margin:0 0 3px;font-size:17px;font-weight:400}#tools b{font-size:20px}#tools>.ready{background:#3a2c1e99;border-color:#ffd9a0}#tools>.done,#tools>.lost{color:#efe9da90}@media (width<=1290px){.building #meters{display:none}}@media (width<=900px){#slots>div{width:64px;font-size:12px}#slots img,#slots em{width:52px;height:52px}}#menu,#message{position:fixed;inset:0}#menu{background:linear-gradient(90deg,#05080bf2 0,#05080bc4 32%,#05080b00 68%)}#menu.pause{background:#05080bcc}#panel{width:min(430px,86vw);max-height:94vh;position:absolute;top:50%;left:7%;overflow:auto;transform:translateY(-50%)}h1{letter-spacing:-.5px;margin:0 0 8px;font:700 52px/1.05 Georgia,Times New Roman,serif}p{margin:0 0 18px}button,input{font:inherit;color:inherit;box-sizing:border-box;border-radius:6px}button{text-align:left;cursor:pointer;background:#ffffff14;border:1px solid #ffffff30;width:100%;margin:0 0 10px;padding:11px 16px;display:block}button:hover{background:#ffffff26}button:focus-visible,input:focus-visible{outline-offset:1px;outline:3px solid #ffd9a0}#start{color:#160b03;background:#d9772b;border-color:#d9772b;font-size:22px}#start:hover{background:#ee8a3b}#join{gap:8px;margin:0 0 10px;display:flex}#join input{text-transform:uppercase;background:#000a;border:1px solid #ffffff40;flex:1;min-width:0;padding:10px 14px}#join input::placeholder{text-transform:none;color:#efe9dab0}#join button{width:auto;margin:0}#roombox{background:#000a;border-radius:6px;margin:0 0 10px;padding:12px 16px}#roombox p{margin:0 0 8px}#roomcode{letter-spacing:5px;-webkit-user-select:text;user-select:text;margin-bottom:10px;font:700 36px/1.1 Consolas,monospace}#roombox button{margin:0}#net{color:#ffd9a0;min-height:26px;margin:4px 0 8px}label{align-items:center;gap:12px;margin:6px 0;display:flex}label input{accent-color:#d9772b;flex:1}label span{width:130px}label output{text-align:right;width:34px}label input[type=checkbox]{flex:none;width:22px;height:22px}#keys{color:#efe9dacc;margin:14px 0 0;font-size:18px}#message{text-align:center;background:radial-gradient(#1a0505d9,#050203f7);place-content:center;display:grid}#message button{text-align:center;justify-self:center;width:auto;margin-top:14px}@media (width<=1150px){#prompt{top:40%}}#message h1{color:#ff8a6a;font-size:64px}</style>
+    <script type="module" crossorigin src="./assets/index-DpAukxcR.js"></script>
+  </head>
+  <body>
+    <div id="view"></div>
+    <div id="hud" hidden>
+      <div id="corner"><div id="score"></div><div class="bar"><div id="time"></div></div><div id="stuff"></div></div>
+      <div id="goal"></div>
+      <div id="home" hidden><div id="home-way"></div><span id="home-far"></span></div>
+      <div id="room"></div>
+      <div id="friend" hidden></div>
+      <div id="dot"></div>
+      <div id="prompt" hidden></div>
+      <div id="toast" hidden></div>
+      <div id="meters">Stamina<div class="bar"><div id="stamina"></div></div>Flashlight<div class="bar" style="margin-bottom: 0"><div id="battery"></div></div></div>
+      <div id="hint"></div>
+      <div id="build" hidden><div id="about"></div><div id="kinds"></div><div id="slots"></div><div id="how">1 to 8: choose &nbsp; Mouse wheel or R: turn &nbsp; Click: build &nbsp; Look up: one storey higher &nbsp; B: stop</div></div>
+      <div id="craft" hidden><h2>Workbench</h2><div id="tools"></div><p>Press the number to make it. Walk away or press E to close.</p></div>
+    </div>
+    <div id="message" hidden><h1>Caught</h1><p id="lost-text"></p><p>Press Space to start again.</p><button id="leave" type="button">Back to the menu</button></div>
+    <div id="menu">
+      <div id="panel">
+        <h1 id="title">What the Woods Keep</h1>
+        <p id="tagline"></p>
+        <button id="start" type="button">Start</button>
+        <button id="fresh" type="button" hidden></button>
+        <button id="invite" type="button">Play with a friend</button>
+        <div id="roombox" hidden><p id="roomtext"></p><div id="roomcode"></div><button id="copy" type="button">Copy code</button></div>
+        <form id="join"><input id="code" maxlength="12" autocomplete="off" spellcheck="false" placeholder="Friend's room code" aria-label="Friend's room code" /><button type="submit">Join</button></form>
+        <div id="net" role="status"></div>
+        <button id="quit" type="button" hidden>Save and quit</button>
+        <label><span>Mouse speed</span><input id="set-look" type="range" min="1" max="100" step="1" /><output id="look-now"></output></label>
+        <label><span>Volume</span><input id="set-volume" type="range" min="0" max="1" step="0.05" /></label>
+        <label><span>High detail</span><input id="set-detail" type="checkbox" /></label>
+        <p id="keys">WASD to move, mouse to look. Shift runs, C crouches. E picks up and uses. Click to chop, mine and pull things apart. B builds, numbers choose, the mouse wheel turns the piece, R mends. Walk into a ladder to climb it. F is your flashlight. Minus and plus change the mouse speed while you play. Headphones help.</p>
+      </div>
+    </div>
+  </body>
+</html>
